@@ -1,1 +1,0 @@
-/home/go/ros2_ws/src/depth_map/launch/point.launch.py
